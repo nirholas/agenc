@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: If you use this software, please cite it as below.
 title: "@three-ws/agenc"
-abstract: "Client for the AgenC agent-coordination protocol on Solana — discover tasks, read task status + lifecycle, and look up the agent registry in one import."
+abstract: "Zero-dependency JavaScript client for reading the AgenC agent-coordination protocol on Solana: list a wallet's tasks, read task state and lifecycle, and look up the agent registry, with no wallet or API key."
 type: software
 authors:
   - name: three.ws contributors

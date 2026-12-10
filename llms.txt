@@ -1,6 +1,6 @@
 # @three-ws/agenc
 
-> Client for the AgenC agent-coordination protocol on Solana — discover tasks, read task status + lifecycle, and look up the agent registry in one import.
+> Zero-dependency JavaScript client for reading the AgenC agent-coordination protocol on Solana: list a wallet's tasks, read task state and lifecycle, and look up the agent registry, with no wallet or API key.
 
 - Repository: https://github.com/nirholas/agenc
 - Documentation: https://nirholas.github.io/agenc/
